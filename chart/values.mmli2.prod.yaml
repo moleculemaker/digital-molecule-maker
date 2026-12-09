@@ -5,7 +5,6 @@ ingress:
   - dmm.moleculemaker.org
   tls: true
   annotations:
-    cert-manager.io/cluster-issuer: letsencrypt-production
     kubernetes.io/tls-acme: "true"
     traefik.ingress.kubernetes.io/router.tls: "true"
     traefik.ingress.kubernetes.io/router.middlewares: "dmm-dmm-prod-domain-redirect@kubernetescrd"
